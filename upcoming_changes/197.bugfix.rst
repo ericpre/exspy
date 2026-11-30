@@ -1,0 +1,1 @@
+Read the installed eXSpy distribution version instead of the HyperSpy version.
